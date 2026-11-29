@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T09:32:30.551260",
+    "generated_at": "2026-11-29T09:34:40.153981",
     "version": "8.0.0",
     "data_integrity": "COMPLETE",
     "sources": {
@@ -14,7 +14,7 @@
     }
   },
   "latest": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "balance_sheet": 6732044000.0,
     "tga": 902038000.0,
     "tga_source": "FRED WTREGEN (Weekly)",
@@ -44,7 +44,7 @@
     "confidence": 73,
     "status": "BUBBLE DETECTED",
     "tc_days": 110,
-    "tc_date": "2027-03-18",
+    "tc_date": "2027-03-19",
     "r2": 0.734555261028497,
     "omega": 6.5,
     "m": 0.2
@@ -62,23 +62,23 @@
     "current_billion": 0.35,
     "drain_rate_per_day": 0.0,
     "days_to_exhaustion": 2333,
-    "projected_zero_date": "2033-04-18"
+    "projected_zero_date": "2033-04-19"
   },
   "global_m2": {
     "current": null,
     "roc_30d": null
   },
   "stablecoins": {
-    "total_mcap": 282.8,
+    "total_mcap": 282.67,
     "breakdown": {
       "USDT": 173.5,
-      "USDC": 69.4,
+      "USDC": 69.5,
       "USDe": 4.9,
       "DAI": 3.7,
       "USDS": 3.1,
       "RLUSD": 2.8,
-      "USD1": 2.8,
       "USDG": 2.6,
+      "USD1": 2.6,
       "PYUSD": 2.3,
       "U": 1.6
     },
