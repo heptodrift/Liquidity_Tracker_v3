@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T15:09:13.129741",
+    "generated_at": "2026-12-14T16:29:47.443759",
     "version": "8.0.0",
     "data_integrity": "COMPLETE",
     "sources": {
@@ -14,7 +14,7 @@
     }
   },
   "latest": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "balance_sheet": 6743107000.0,
     "tga": 867519000.0,
     "tga_source": "FRED WTREGEN (Weekly)",
@@ -24,12 +24,12 @@
     "net_liquidity": -861151893000.0,
     "spx": 7066.17,
     "ssn": 80.9,
-    "vix": 26.23,
+    "vix": 23.25,
     "yield_curve": 0.14,
-    "hy_spread": 3.76
+    "hy_spread": 3.8
   },
   "regime": {
-    "composite": 61.2,
+    "composite": 58.8,
     "status": "ELEVATED",
     "signal": "REDUCE RISK"
   },
@@ -44,17 +44,17 @@
     "confidence": 74,
     "status": "BUBBLE DETECTED",
     "tc_days": 110,
-    "tc_date": "2027-04-02",
+    "tc_date": "2027-04-03",
     "r2": 0.7456934258415024,
     "omega": 6.5,
     "m": 0.2
   },
   "credit_stress": {
     "status": "ELEVATED",
-    "score": 25,
-    "vix": 26.23,
+    "score": 15,
+    "vix": 23.25,
     "yield_curve": 0.14,
-    "hy_spread": 3.76,
+    "hy_spread": 3.8,
     "cp_tbill_spread": 24.0
   },
   "rrp_countdown": {
@@ -69,7 +69,7 @@
     "roc_30d": null
   },
   "stablecoins": {
-    "total_mcap": 282.7,
+    "total_mcap": 282.62,
     "breakdown": {
       "USDT": 172.3,
       "USDC": 69.7,
